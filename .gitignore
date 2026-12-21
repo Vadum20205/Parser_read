@@ -1,0 +1,8 @@
+desktop.ini
+.codex/
+
+# Claude
+.claude/
+CLAUDE.md
+.claude-mem/
+.serena/

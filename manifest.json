@@ -1,0 +1,84 @@
+{
+    "manifest_version": 3,
+    "name": "Copy to read",
+    "version": "1.0.23",
+    "description": "Help read",
+    "icons": {
+        "128": "read.png"
+    },
+    "permissions": [
+        "storage",
+        "tabs",
+        "notifications"
+    ],
+    "host_permissions": [
+        "https://novelbin.lanovels.net/*",
+        "https://novelbin.com/*",
+        "https://novelbin.me/*",
+        "https://www.fansmtl.com/*",
+        "https://www.fannovels.com/*",
+        "https://www.fannovels.org/*",        
+        "https://www.royalroad.com/*",
+        "https://www.fanfiction.net/*",
+        "https://www.fansmtl.org/*",        
+        "https://www.scribblehub.com/*",        
+        "https://novelbin.noveltop1.me/*",     
+        "https://www.readlightnovel.meme/*",                   
+        "https://wuxiayue.com/*",
+        "https://www.fanmtl.com/*",
+        "https://www.fanmtl.org/*",
+        "https://loveread.ec/*",
+        "https://ranobelib.me/*",
+        "https://ranobehub.org/*",
+        "https://wtr-lab.com/*",
+        "https://www.empirenovel.com/*",
+        "https://novelping.com/*",
+        "http://127.0.0.1:8000/*",
+        "http://localhost/*"
+    ],
+ 
+    "content_scripts": [
+        {
+            "css" : ["css/chstyle.css"],
+            "js": [ "js/jquery.js", "js/main.js", "js/run.js" ],
+            "matches": [ "https://www.fansmtl.com/*",  "https://www.fannovels.com/*", "https://www.fannovels.org/*",  "https://www.royalroad.com/*" ,
+                "https://www.fanmtl.org/*",
+                "https://wuxiayue.com/list/*", 
+                "https://www.readlightnovel.meme/*",
+                "https://www.fanmtl.com/*", 
+                "https://novelbin.com/*", "https://novelbin.me/*",
+                "https://novelbin.lanovels.net/*",
+                "https://www.fanfiction.net/*",  "https://www.fansmtl.org/*", 
+                "https://novelbin.noveltop1.me/*" , 
+                "https://www.scribblehub.com/*" ,
+                "https://loveread.ec/*", "https://ranobelib.me/*",
+                "https://ranobehub.org/*", "https://wtr-lab.com/*",
+                "https://www.empirenovel.com/*",
+                "https://novelping.com/*"
+            ],
+            "run_at": "document_end",
+            "all_frames": true
+        }
+    ],
+    "web_accessible_resources": [
+    {
+        "resources": [
+            "/js/run.js",
+            "/js/jquery.js",
+            "/css/chstyle.css",
+            "read.png",
+            "btn_cat.png"
+        ],
+        "matches": [
+            "*://*/*"
+        ]
+    }
+  ],
+ "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';"
+ },
+     "action": {
+        "default_title":"read",
+        "default_icon": "read.png"
+     }
+}
